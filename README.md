@@ -140,6 +140,7 @@ Real-world onboarding teardowns, grouped by product type so it is easier to find
 <details>
 <summary><strong>Focus, Habits & Lifestyle</strong> — 12 examples</summary>
 
+- [Frenzy](https://x.com/jaimintf/status/2130259824307065257) - TikTok style intro onboarding
 - [Levla](https://x.com/edwin1/status/2109283629423616363) - RPG styled habit tracker.
 - [Anything](https://x.com/heysatya_/status/2065705525380321529) - Polished general onboarding.
 - [Focus Town](https://x.com/cesaralvarezll/status/2085442862628687876) - Animal Crossing-inspired focus experience.
