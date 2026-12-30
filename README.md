@@ -51,7 +51,7 @@ Essential services for building, shipping, measuring, and monetizing an app.
 
 ## Ideas & Guides
 
-<img width="574" height="442" alt="image" src="<img width="1800" height="1440" alt="image" src="https://github.com/user-attachments/assets/6f6ba27b-e107-437b-915d-12bfe07ce268" />
+<img width="574" height="442" alt="image" src="https://github.com/user-attachments/assets/6f6ba27b-e107-437b-915d-12bfe07ce268" />
 <img width="574" alt="US app revenue growth versus time-spent growth by category, since 2025. Source: Sensor Tower, September 15, 2026; chart by a16z." src="assets/app-revenue-vs-usage-growth.webp" />
 
 > Profitable niches usually have 3 things: a clear before/after, a subscription people don't cancel, and a daily habit.
