@@ -74,10 +74,6 @@ Essential services for building, shipping, measuring, and monetizing an app.
 - [Before.click - App Store screenshots](https://before.click/)
 - [60fps Design](https://60fps.design/apps)
 
-### Colors
-
-- [Coolors](https://coolors.co/) - Palette generator
-
 ### Icons
 
 - [Popular App Icons](https://icon.museum/) - Browse recognizable app-icon references.
@@ -104,6 +100,7 @@ Essential services for building, shipping, measuring, and monetizing an app.
 
 ### Guides
 
+- [Visual breakdown of popular apps](https://x.com/jacobrodri_/status/2136811684471922785)
 - [Prompt to create product pages and search results from existing screenshots](https://x.com/MaxHirsch13/status/2108636735358058608)
 - [Skeleton loaders instead of spinners](https://x.com/adrian_partain/status/2121025662832271381)
 - [Fix These 5 Screens to Make Your App Look 10x Better](https://x.com/heysatya_/status/2087165671583150546)
