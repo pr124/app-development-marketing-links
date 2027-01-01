@@ -183,6 +183,7 @@ Real-world onboarding teardowns, grouped by product type so it is easier to find
 
 ### Guide
 
+- [10 well designed onboarding apps](https://x.com/jaimintf/status/2139035838134862254)
 - [Onboarding Structure Behind a 94% Paywall View Rate](https://x.com/maxzrco/status/2086919205601820831)
 - [First onboarding question - What is your goal?](https://x.com/LinoLeighton/status/2083659575509590326)
 
