@@ -28,7 +28,7 @@ Essential services for building, shipping, measuring, and monetizing an app.
 - [Components](https://component.gallery/) - UI component reference library.
 - [ScreenDesign](https://screensdesign.com/) - Mobile screen and onboarding inspiration.
 - [Onbo Hub](https://onbo-hub.com/) - App onboarding screens.
-- [Sensor Tower](https://app.sensortower.com/?app_tab=trending&category=0&app_id=6447582581) - App-market and competitor research.
+- [App Figures](https://appfigures.com/) - App-market and competitor research.
 
 ### Build & Ship
 
